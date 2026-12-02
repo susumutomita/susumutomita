@@ -34,11 +34,11 @@
 
 ### Zenn Articles
 <!-- BLOG-POST-LIST:START -->
+- [古い設定画面から、新しい変更を上書きしない](https://zenn.dev/bull/articles/stale-settings-if-match-ecr)
 - [Cloud Mapの検出結果は、登録リビジョンが同じでも変わる](https://zenn.dev/bull/articles/cloud-map-discovery-revision)
 - [TenkaCloudSimulator 開発日記：ChatGPTのDotで開発が自律的に続く仕組みをつくる](https://zenn.dev/bull/articles/tenkacloud-simulator-devlog-20261126)
 - [シミュレーター開発日記：SNSの1件を2つのSQSキューへ届ける](https://zenn.dev/bull/articles/tenkacloud-simulator-devlog-20261110)
 - [シンギュラリティソサイエティのブートキャンプで取り組んだTenkaCloudの紹介](https://zenn.dev/singularity/articles/singularity-society-bootcamp-demo-day)
-- [シミュレーター開発日記：S3の分割アップロードを完了と中止まで試す](https://zenn.dev/bull/articles/tenkacloud-simulator-devlog-20261109)
 <!-- BLOG-POST-LIST:END -->
 
 ## links
