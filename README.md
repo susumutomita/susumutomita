@@ -34,11 +34,11 @@
 
 ### Zenn Articles
 <!-- BLOG-POST-LIST:START -->
+- [公開ALBを非公開にするための安全な移行手順](https://zenn.dev/bull/articles/cloudfront-internal-alb-four-stage-migration)
 - [2026年末、私の現在のAIをつかった開発環境](https://zenn.dev/bull/articles/ai-dev-environment-2026)
 - [AWS Organizationsのアカウント移動を、読み戻しまでローカルで試す](https://zenn.dev/bull/articles/tenkacloud-simulator-organizations-move-20261202)
 - [古い設定画面から、新しい変更を上書きしない](https://zenn.dev/bull/articles/stale-settings-if-match-ecr)
 - [Cloud Mapの検出結果は、登録リビジョンが同じでも変わる](https://zenn.dev/bull/articles/cloud-map-discovery-revision)
-- [TenkaCloudSimulator 開発日記：ChatGPTのDotで開発が自律的に続く仕組みをつくる](https://zenn.dev/bull/articles/tenkacloud-simulator-devlog-20261126)
 <!-- BLOG-POST-LIST:END -->
 
 ## links
