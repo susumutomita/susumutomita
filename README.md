@@ -21,11 +21,11 @@
 
 ### Zenn Articles
 <!-- BLOG-POST-LIST:START -->
+- [Singularity Society BootCampで過ごした2026年を振り返る](https://zenn.dev/singularity/articles/singularity-society-bootcamp-2026-retrospective)
 - [ブラウザだけでクラウド障害演習を作る：LinuxとAWS互換コンソールをどうつないだか](https://zenn.dev/bull/articles/tenkacloud-keep-it-cold-browser-linux)
 - [公開ALBを非公開にするための安全な移行手順](https://zenn.dev/bull/articles/cloudfront-internal-alb-four-stage-migration)
 - [2026年末、私の現在のAIをつかった開発環境](https://zenn.dev/bull/articles/ai-dev-environment-2026)
 - [AWS Organizationsのアカウント移動を、読み戻しまでローカルで試す](https://zenn.dev/bull/articles/tenkacloud-simulator-organizations-move-20261202)
-- [古い設定画面から、新しい変更を上書きしない](https://zenn.dev/bull/articles/stale-settings-if-match-ecr)
 <!-- BLOG-POST-LIST:END -->
 
 ## links
