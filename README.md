@@ -21,11 +21,11 @@
 
 ### Zenn Articles
 <!-- BLOG-POST-LIST:START -->
+- [大会を開く処理が2つあったので、TenkaCloudをRustで設計し直した](https://zenn.dev/bull/articles/tenkacloud-rust-rewrite)
 - [1つのローカルエンドポイントでS3からCodeBuildへZIPを渡す](https://zenn.dev/bull/articles/tenkacloud-local-codebuild-s3-source)
 - [Singularity Society BootCampで過ごした2026年を振り返る](https://zenn.dev/singularity/articles/singularity-society-bootcamp-2026-retrospective)
 - [ブラウザだけでクラウド障害演習を作る：LinuxとAWS互換コンソールをどうつないだか](https://zenn.dev/bull/articles/tenkacloud-keep-it-cold-browser-linux)
 - [公開ALBを非公開にするための安全な移行手順](https://zenn.dev/bull/articles/cloudfront-internal-alb-four-stage-migration)
-- [2026年末、私の現在のAIをつかった開発環境](https://zenn.dev/bull/articles/ai-dev-environment-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ## links
