@@ -5,6 +5,9 @@
   <a href="https://github.com/susumutomita">
     <img height="20" src="https://img.shields.io/github/followers/susumutomita?label=follow&logo=github&style=flat" />
   </a>
+  <a href="https://susumutomita.github.io/pr-meter/?user=susumutomita">
+    <img height="20" src="https://img.shields.io/github/issues-search?query=author%3Asusumutomita%20is%3Apr%20is%3Amerged%20is%3Apublic&label=public%20merged%20PRs&color=007a3d" alt="Public merged PRs" />
+  </a>
 </p>
 
 [![](https://raw.githubusercontent.com/susumutomita/susumutomita/main/profile-summary-card-output/nord_dark/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
