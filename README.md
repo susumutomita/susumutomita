@@ -24,11 +24,11 @@
 
 ### Zenn Articles
 <!-- BLOG-POST-LIST:START -->
+- [AIごとに頼み方を変えていたので、公式ガイドと答え合わせをした](https://zenn.dev/bull/articles/claude-dots-how-to-ask)
 - [GitHubのユーザー名だけで、先月の開発はどこまで数えられるか](https://zenn.dev/bull/articles/github-username-pr-metrics)
 - [大会を開く処理が2つあったので、TenkaCloudをRustで設計し直した](https://zenn.dev/bull/articles/tenkacloud-rust-rewrite)
 - [1つのローカルエンドポイントでS3からCodeBuildへZIPを渡す](https://zenn.dev/bull/articles/tenkacloud-local-codebuild-s3-source)
 - [Singularity Society BootCampで過ごした2026年を振り返る](https://zenn.dev/singularity/articles/singularity-society-bootcamp-2026-retrospective)
-- [ブラウザだけでクラウド障害演習を作る：LinuxとAWS互換コンソールをどうつないだか](https://zenn.dev/bull/articles/tenkacloud-keep-it-cold-browser-linux)
 <!-- BLOG-POST-LIST:END -->
 
 ## links
